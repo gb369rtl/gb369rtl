@@ -1,6 +1,6 @@
 # Geetam Bhardwaj
 
-Agentic AI full-stack engineer in Jaipur, India. I build AI agents that do real work: the agent, the MCP tools it calls, the screen where a person approves each change, and the queues, evals and tracing behind it.
+Agentic AI full-stack engineer in Gurugram, India. I build AI agents that do real work: the agent, the MCP tools it calls, the screen where a person approves each change, and the queues, evals and tracing behind it.
 
 [geetam.dev](https://geetam.dev) · [LinkedIn](https://www.linkedin.com/in/gb369rtl/) · gb369rtl@gmail.com
 
